@@ -1,0 +1,13 @@
+# Supervisor logs and pid files
+*.log
+*.pid
+supervisor.sock
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
